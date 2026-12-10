@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arthur Batista Lage e Silva — Portfólio</title>
+<meta name="description" content="Estudante de Engenharia de Computação no CEFET-MG, com interesse em aprendizado de máquina e cibersegurança.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #eef2f0;
+    --ink: #14213d;
+    --muted: #4a5670;
+    --line: #c5d0cc;
+    --accent: #0b7a6e;
+    --accent-soft: #d3ebe6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0f1a2e;
+      --ink: #e8eeee;
+      --muted: #a3b0c4;
+      --line: #2a3a56;
+      --accent: #5fd0be;
+      --accent-soft: #17323a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.65;
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 52rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  header { padding: 5rem 0 3rem; border-bottom: 1px solid var(--line); }
+  h1 {
+    font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 700;
+    font-size: clamp(2.6rem, 9vw, 5.2rem);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    margin: 0 0 1.25rem;
+  }
+  .lead { max-width: 36rem; font-size: 1.2rem; color: var(--muted); margin: 0 0 1.75rem; }
+  nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+  nav a { font-weight: 500; }
+
+  section { padding: 3rem 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  h2 {
+    font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 1.7rem;
+    letter-spacing: -0.01em;
+    margin: 0 0 1.25rem;
+  }
+  p { max-width: 38rem; margin: 0 0 1rem; }
+
+  .facts { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1.75rem; margin: 0; max-width: 38rem; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; font-weight: 500; }
+
+  .projects { list-style: none; margin: 0; padding: 0; }
+  .projects li { padding: 1.25rem 0; border-top: 1px solid var(--line); }
+  .projects li:first-child { border-top: 0; padding-top: 0; }
+  .projects h3 {
+    font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+    font-size: 1.2rem;
+    margin: 0 0 0.25rem;
+  }
+  .projects p { margin: 0 0 0.6rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; margin: 0; list-style: none; }
+  .tags li {
+    border: 0; padding: 0.1rem 0.6rem;
+    background: var(--accent-soft); color: var(--ink);
+    border-radius: 999px; font-size: 0.85rem;
+  }
+
+  footer { padding: 2.5rem 0 4rem; color: var(--muted); font-size: 0.95rem; }
+
+  @media (max-width: 34rem) {
+    header { padding-top: 3rem; }
+    .facts { grid-template-columns: 1fr; gap: 0; }
+    .facts dd { margin-bottom: 0.75rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Arthur Batista<br>Lage e Silva</h1>
+    <p class="lead">Estudante de Engenharia de Computação no CEFET-MG, em Divinópolis. Programo desde 2021 e estou explorando a área de cibersegurança junto com a graduação.</p>
+    <nav aria-label="Seções">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p>Comecei a programar em 2021, de forma autodidata, e hoje me considero em nível júnior, aprendendo na prática e construindo projetos acadêmicos e de pesquisa. Também atuei como monitor de programação, o que me ensinou a explicar bem o que sei.</p>
+    <dl class="facts">
+      <dt>Curso</dt><dd>Engenharia de Computação, CEFET-MG (Campus Divinópolis)</dd>
+      <dt>Formatura</dt><dd>Previsão para 2028</dd>
+      <dt>Local</dt><dd>Divinópolis, MG</dd>
+      <dt>Experiência</dt><dd>Monitoria de programação</dd>
+      <dt>Interesses</dt><dd>Aprendizado de máquina, redes, cibersegurança</dd>
+    </dl>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <ul class="projects">
+
+      <li>
+        <h3>Job Interview Kombat</h3>
+        <p>Projeto de iniciação científica para praticar inglês em entrevistas de emprego, desenvolvido com Rafael Rocha e orientado por Maria Isabel Viana. Apresentado na FEBIC 2026, em Joinville.</p>
+        <ul class="tags"><li>Iniciação científica</li><li>Inglês</li><li>FEBIC 2026</li></ul>
+      </li>
+
+      <li>
+        <h3>Detecção de fraude com aprendizado federado</h3>
+        <p>Artigo e código sobre detecção de fraude em cartão de crédito (base ULB/Kaggle) usando FedAvg, undersampling adaptativo e cenário Non-IID.</p>
+        <ul class="tags"><li>Machine learning</li><li>Aprendizado federado</li><li>Python</li></ul>
+      </li>
+
+      <li>
+        <h3>Rede corporativa com Active Directory</h3>
+        <p>Rede com domínio, DHCP, DNS, GPO e firewall, montada em máquinas virtuais no VirtualBox com Windows Server.</p>
+        <ul class="tags"><li>Redes</li><li>Windows Server</li><li>Active Directory</li></ul>
+      </li>
+
+      <li>
+        <h3>Simulador multicore</h3>
+        <p>Trabalho final de Sistemas Operacionais: simulador de escalonamento em ambiente multicore.</p>
+        <ul class="tags"><li>Sistemas operacionais</li></ul>
+      </li>
+
+      <li>
+        <h3>Aprendizado semissupervisionado</h3>
+        <p>Experimento prático com a base Wine (UCI), comparando self-training e label propagation no Google Colab.</p>
+        <ul class="tags"><li>Machine learning</li><li>Google Colab</li></ul>
+      </li>
+
+      <li>
+        <h3>Controle PID por Ziegler-Nichols</h3>
+        <p>Práticas de laboratório de Teoria de Controle: diagramas de Bode, critério de Routh, lugar das raízes e sintonia de PID em Python.</p>
+        <ul class="tags"><li>Teoria de controle</li><li>Python</li></ul>
+      </li>
+
+    </ul>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Aberto a conversas sobre estágio e projetos, principalmente em tecnologia e segurança.</p>
+    <p>
+      <!-- Troque pelos seus links reais -->
+      <a href="https://github.com/arthur-lage">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/arthur-lage">LinkedIn</a> ·
+      <a href="mailto:arthurlage2006@gmail.com">E-mail</a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">Arthur Batista Lage e Silva · Divinópolis, MG</div>
+</footer>
+
+</body>
+</html>
